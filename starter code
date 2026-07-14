@@ -1,0 +1,11 @@
+using UnityEngine;
+
+public class Menu
+{
+    public bool menuOpen = false;
+
+    public void ToggleMenu()
+    {
+        menuOpen = !menuOpen;
+    }
+}
